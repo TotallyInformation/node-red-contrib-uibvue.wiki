@@ -1,4 +1,4 @@
-What is next?
+## What is next?
 
 * [ ] Update uibuilder to support uibvue
 
@@ -7,3 +7,7 @@ What is next?
 
 * [ ] Identify likely candidates for components/nodes
 
+## Questions needing answers
+
+* How can we allow other people to contribute additional nodes?
+* How can we make uibuilder a peer dependency.
